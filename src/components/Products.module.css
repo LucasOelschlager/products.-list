@@ -1,0 +1,8 @@
+.productsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 24px;
+}
